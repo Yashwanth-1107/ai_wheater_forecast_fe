@@ -22,9 +22,4 @@ if st.button("Ask Agent"):
         }
     )
 
-    data = res.json()
-
-if "messages" in data:
-    st.success(data["messages"][-1]["content"])
-else:
-    st.error(data)
+    st.success(res.json()["messages"][-1]["content"])
