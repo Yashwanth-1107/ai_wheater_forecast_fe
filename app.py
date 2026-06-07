@@ -1,7 +1,8 @@
 import streamlit as st
 import requests
+import os
 
-S_URL = "http://127.0.0.1:8000"
+S_URL = os.getenv("be_url")
 
 st.title("AI Weather Checking")
 
