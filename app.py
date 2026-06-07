@@ -22,6 +22,4 @@ if st.button("Ask Agent"):
         }
     )
 
-    st.success(
-    res.json()["messages"][-1]["content"]
-)
+    st.write(res.json())
